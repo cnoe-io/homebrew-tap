@@ -5,20 +5,20 @@
 class IdpbuilderNightly < Formula
   desc ""
   homepage "https://cnoe.io"
-  version "0.11.0-nightly.20261219"
+  version "0.11.0-nightly.20261220"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/cnoe-io/idpbuilder/releases/download/v0.11.0-nightly.20261219/idpbuilder-darwin-amd64.tar.gz"
-      sha256 "ded6c798e37d6a1cf5d0e0a589ed52213f0e485dd05fa9776078ca3a0fcc6ef4"
+      url "https://github.com/cnoe-io/idpbuilder/releases/download/v0.11.0-nightly.20261220/idpbuilder-darwin-amd64.tar.gz"
+      sha256 "e504b54784a2ca7dc69f28aff712cf34799bbfef484ab4cdd54e97fb391f8357"
 
       define_method(:install) do
         bin.install "idpbuilder"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/cnoe-io/idpbuilder/releases/download/v0.11.0-nightly.20261219/idpbuilder-darwin-arm64.tar.gz"
-      sha256 "433045f5b0090f77f946e1fe71dbc24465a64840c5c3dda3a5744f18ef2119c9"
+      url "https://github.com/cnoe-io/idpbuilder/releases/download/v0.11.0-nightly.20261220/idpbuilder-darwin-arm64.tar.gz"
+      sha256 "62693ad98084d7c860db31f9ea33e1d1a56a74fbab4048ed9fb56dc552246579"
 
       define_method(:install) do
         bin.install "idpbuilder"
@@ -28,15 +28,15 @@ class IdpbuilderNightly < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/cnoe-io/idpbuilder/releases/download/v0.11.0-nightly.20261219/idpbuilder-linux-amd64.tar.gz"
-      sha256 "e287e970bd325a5be820df470731b359360630338144cb86db2ff76b1ae78a4c"
+      url "https://github.com/cnoe-io/idpbuilder/releases/download/v0.11.0-nightly.20261220/idpbuilder-linux-amd64.tar.gz"
+      sha256 "4d127915a9e31322f482433edb98f617458bd13cad82b8e0f2e23ef4311a3f39"
       define_method(:install) do
         bin.install "idpbuilder"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/cnoe-io/idpbuilder/releases/download/v0.11.0-nightly.20261219/idpbuilder-linux-arm64.tar.gz"
-      sha256 "481d62cb06e09afc36ff227c6eef1d80e1712dd4f720c4bf69e09e883184a09d"
+      url "https://github.com/cnoe-io/idpbuilder/releases/download/v0.11.0-nightly.20261220/idpbuilder-linux-arm64.tar.gz"
+      sha256 "b04a6b2f2fba35bd0980baad1eb21f950f8838d667f713cc72546a992b54b5c6"
       define_method(:install) do
         bin.install "idpbuilder"
       end
